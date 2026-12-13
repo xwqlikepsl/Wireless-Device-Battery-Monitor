@@ -736,6 +736,7 @@ pub fn poll_hardware(ids: &[(u16, u16)]) -> Vec<DeviceStatus> {
     drivers::mojhon::poll(&mut ctx);
     drivers::vgn_kc2::poll(&mut ctx);
     drivers::akko::poll(&mut ctx);
+    drivers::akko_s9::poll(&mut ctx);
     drivers::hecate::poll(&mut ctx);
     drivers::eightbitdo::poll(&mut ctx);
     drivers::hid_battery::poll(&mut ctx);
@@ -999,6 +1000,7 @@ fn poll_with(colls: Vec<HidColl>) -> Vec<DeviceStatus> {
     drivers::mojhon::poll(&mut ctx);
     drivers::vgn_kc2::poll(&mut ctx);
     drivers::akko::poll(&mut ctx);
+    drivers::akko_s9::poll(&mut ctx);
     drivers::hecate::poll(&mut ctx);
     drivers::eightbitdo::poll(&mut ctx);
     drivers::hid_battery::poll(&mut ctx);
